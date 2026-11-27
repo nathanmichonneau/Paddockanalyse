@@ -157,7 +157,7 @@ include("./entete.php");
         echo '<input type="hidden" name="id" value="' . $ligne['constructorId'] . '">';
         echo '<button type="submit" class="btn-petit">Supprimer</button>';
         echo '</form>';
-        echo '</td>';
+        echo '</td>'; 
         echo '</tr>';
         // On compte une écurie de plus
         $nb = $nb + 1;

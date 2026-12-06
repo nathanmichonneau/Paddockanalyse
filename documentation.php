@@ -37,7 +37,7 @@ include("./entete.php");
 <p>
     Les données viennent du jeu de données OpenData « Formula 1 World Championship » publié sur Kaggle
     (issu de la base Ergast). Les fichiers CSV ont été nettoyés (temps convertis en secondes, valeurs manquantes
-    remplacées par NULL) puis importés dans MySQL par le script <code>importer_donnees.php</code>.
+    remplacées par NULL) puis importés dans MySQL par le script Python <code>importer_donnees.py</code>.
 </p>
 <table>
     <tr><th>Table MySQL</th><th>Fichier source</th><th>Contenu</th><th class="num">Lignes</th></tr>
@@ -78,7 +78,7 @@ include("./entete.php");
 <h2>Cas d'utilisation</h2>
 <p>Le site n'a pas d'espace de connexion : il n'y a qu'un seul acteur, le visiteur, qui peut tout consulter et gérer les écuries.</p>
 <p class="diagramme">
-    <img src="uml/diagramme_cas_utilisation.png" alt="Diagramme de cas d'utilisation ">
+    <img src="uml/diagramme_cas_utilisation.png" alt="Diagramme de cas d'utilisation">
 </p>
 
 <h2>Technologies</h2>

@@ -1,7 +1,4 @@
 # importer_donnees.py : importe les fichiers CSV dans la base MySQL
-# Avant : installer le module avec   pip install pymysql
-# Avant : avoir créé les tables avec sql/creation_base.sql (phpMyAdmin)
-
 import csv
 import pymysql
 
@@ -76,6 +73,11 @@ importer("course", "cleaned_races.csv")
 importer("resultat", "cleaned_results.csv", ["fastestLapTime"])
 importer("qualification", "cleaned_qualifying.csv", ["q1", "q2", "q3"])
 importer("classement_ecurie", "cleaned_constructor_standings.csv")
+
+# Une vitesse ou un rang de meilleur tour égal à 0 veut dire "donnée manquante"
+curseur.execute("UPDATE resultat SET fastestLapSpeed = NULL WHERE fastestLapSpeed = 0")
+curseur.execute("UPDATE resultat SET fastestLapRank = NULL WHERE fastestLapRank = 0")
+connexion.commit()
 
 connexion.close()
 print("Import terminé !")

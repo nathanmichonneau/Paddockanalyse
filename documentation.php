@@ -78,7 +78,7 @@ include("./entete.php");
 <h2>Cas d'utilisation</h2>
 <p>Le site n'a pas d'espace de connexion : il n'y a qu'un seul acteur, le visiteur, qui peut tout consulter et gérer les écuries.</p>
 <p class="diagramme">
-    <img src="uml/diagramme_cas_utilisation.svg" alt="Diagramme de cas d'utilisation : le visiteur consulte l'accueil, les écuries, les circuits, les résultats, la comparaison, le tableau de bord et la documentation, et peut ajouter, modifier ou supprimer une écurie.">
+    <img src="uml/diagramme_cas_utilisation.png" alt="Diagramme de cas d'utilisation ">
 </p>
 
 <h2>Technologies</h2>
